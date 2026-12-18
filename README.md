@@ -13,13 +13,16 @@
 ## 🛠️ Technical Skills
 
 ### Programming
-- Java
+- Java, C, Python
 
 ### Core Concepts
 - Object-Oriented Programming (OOP)
 - Data Structures
 - DBMS
 - Software Development Life Cycle (SDLC)
+- Computer Networks
+- Operating Systems
+- Agile Methodologies
 
 ### Web Technologies
 - HTML
@@ -28,6 +31,7 @@
 
 ### Database
 - MySQL
+- PostgreSQL
 
 ### Tools
 - Git
